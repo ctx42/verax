@@ -1,3 +1,7 @@
+## v0.15.4 (Sun, 18 Oct 2026 08:25:04 UTC)
+- ci: set C42_CC_RUN_ID in the workflow environment.
+- chore(deps): update dependencies.
+
 ## v0.15.3 (Thu, 15 Oct 2026 15:01:17 UTC)
 - chore(deps): update dependencies.
 
