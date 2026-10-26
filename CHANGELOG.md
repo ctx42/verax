@@ -1,3 +1,6 @@
+## v0.15.6 (Mon, 26 Oct 2026 21:45:13 UTC)
+- chore(deps): update dependencies.
+
 ## v0.15.5 (Fri, 23 Oct 2026 20:08:38 UTC)
 - chore(deps): update dependencies.
 
