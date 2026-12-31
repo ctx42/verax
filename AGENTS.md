@@ -38,7 +38,6 @@ golangci-lint run --config tmp/.golangci.yml ./...
 - **`pkg/spec`** — Serialization layer. Provides `Spec`, `Source`, `Registry`,
   and `Builder` types so rules can be represented as data and reconstructed at
   runtime (useful for storing validation config in databases or APIs).
-- **`pkg/abc`** — Empty package used only as a test fixture.
 - **`internal/test`** — Shared test helpers.
 
 ### Core Interfaces
